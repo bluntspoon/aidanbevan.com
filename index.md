@@ -63,3 +63,16 @@ description: Aidan Bevan - Certified Junior Gymnastics Coach in Pinetown, South 
     </div>
   </div>
 </section>
+
+<section class="home-app" aria-labelledby="shopping-title">
+  <div class="card app-card">
+    <img class="app-card-icon" src="/assets/images/shop-icon.png" alt="Shopping app icon: a basket with a tick in it" width="112" height="112" loading="lazy">
+    <div class="app-card-body">
+      <p class="app-card-label">Family tool</p>
+      <h2 class="card-title" id="shopping-title">Shopping</h2>
+      <p class="card-text">One list for the whole house. Anyone adds what they need, whoever is in the shop ticks it off, and every phone sees the change while the trolley is still moving.</p>
+      <p class="card-text">No passwords: a household code gets each phone in. Works offline in a shop with no signal, and installs to the home screen.</p>
+      <a href="/shop/" class="btn btn-outline app-card-btn">Open the shopping list</a>
+    </div>
+  </div>
+</section>
