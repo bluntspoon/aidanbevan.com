@@ -53,13 +53,26 @@ description: Aidan Bevan - Certified Junior Gymnastics Coach in Pinetown, South 
 
 <section class="home-app" aria-labelledby="gains-atlas-title">
   <div class="card app-card">
-    <img class="app-card-icon" src="/gains-atlas/icon.svg" alt="Gains Atlas app icon: a flexing figure over a globe" width="112" height="112" loading="lazy">
+    <img class="app-card-icon" src="/gains-atlas/icon.svg" alt="Gains Atlas app icon: a dumbbell" width="112" height="112" loading="lazy">
     <div class="app-card-body">
       <p class="app-card-label">Free tool</p>
       <h2 class="card-title" id="gains-atlas-title">Gains Atlas</h2>
       <p class="card-text">Tap a muscle, get every movement for it — sets, reps, rest and step-by-step form for 138 movements across 23 body parts.</p>
       <p class="card-text">A free tool I made for anyone who trains. No account, no cost, and it works offline once you add it to your home screen.</p>
-      <a href="/gains-atlas/" class="btn btn-outline app-card-btn">Open Gains Atlas</a>
+      <a href="https://gainsatlas.aidanbevan.com/" class="btn btn-outline app-card-btn">Open Gains Atlas</a>
+    </div>
+  </div>
+</section>
+
+<section class="home-app" aria-labelledby="gearpath-title">
+  <div class="card app-card">
+    <img class="app-card-icon" src="/assets/images/gearpath-icon.svg" alt="GearPath app icon: a winding road" width="112" height="112" loading="lazy">
+    <div class="app-card-body">
+      <p class="app-card-label">Aidan's game</p>
+      <h2 class="card-title" id="gearpath-title">GearPath</h2>
+      <p class="card-text">Spot a car, snap it, and it becomes a card you keep — what it is, what it does, and what it is worth in South Africa.</p>
+      <p class="card-text">Start with the 39-car dex, or photograph something it has never seen and the app reads the badge for you.</p>
+      <a href="https://gearpath.aidanbevan.com/" class="btn btn-outline app-card-btn">Open GearPath</a>
     </div>
   </div>
 </section>
