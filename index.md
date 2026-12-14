@@ -53,7 +53,7 @@ description: Aidan Bevan - Certified Junior Gymnastics Coach in Pinetown, South 
 
 <section class="home-app" aria-labelledby="gains-atlas-title">
   <div class="card app-card">
-    <img class="app-card-icon" src="/gains-atlas/icon.svg" alt="Gains Atlas app icon: a dumbbell" width="112" height="112" loading="lazy">
+    <img class="app-card-icon" src="/assets/images/gains-atlas-icon.svg" alt="Gains Atlas app icon: a dumbbell" width="112" height="112" loading="lazy">
     <div class="app-card-body">
       <p class="app-card-label">Free tool</p>
       <h2 class="card-title" id="gains-atlas-title">Gains Atlas</h2>
